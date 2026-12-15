@@ -1,8 +1,8 @@
 # Sql_retail_sales
 ## Database Structure
--**Datebase creation**
+- **Datebase creation**
 
--**Table creation**
+- **Table creation**
 
 ```
 CREATE DATABASE SQL_Proj;
