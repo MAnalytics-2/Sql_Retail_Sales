@@ -3,7 +3,8 @@
 **Datebase creation**
 
 **Table creation**
-`CREATE DATABASE SQL_Proj;
+
+```CREATE DATABASE SQL_Proj;
 
 CREATE TABLE  sales (
 			sales_id INT PRIMARY KEY,
@@ -18,7 +19,9 @@ CREATE TABLE  sales (
 			cogs	FLOAT,
 			total_sales FLOAT
 );
-`
+```
+
+
 ## Data Cleaning and Exploration
 
 ## Data Analysis
