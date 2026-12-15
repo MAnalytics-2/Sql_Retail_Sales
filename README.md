@@ -29,6 +29,7 @@ CREATE TABLE  sales (
 - ### Null values  
 ## Data Analysis
 - The following SQL queries were developed to answer top business questions:
+  
   *we answered 1 question you can check the SQL file above*
 ```
 
