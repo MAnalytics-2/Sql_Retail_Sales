@@ -24,9 +24,11 @@ CREATE TABLE  sales (
 
 
 ## Data Cleaning and Exploration
+- ### duplicated items
 
+- ### Null values  
 ## Data Analysis
-
+- The following SQL queries were developed to answer top business questions: 
 ```
 
 -- 4- count per age (3 groups)
