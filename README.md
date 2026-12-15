@@ -30,7 +30,7 @@ CREATE TABLE  sales (
 ## Data Analysis
 - The following SQL queries were developed to answer top business questions:
   
-  *we answered 1 question you can check the SQL file above*
+  *we answered 11 question you can check the SQL file above*
 ```
 
 -- 4- count per age (3 groups)
